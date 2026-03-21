@@ -48,5 +48,5 @@ interface=gr.Interface(
     title="AI Meeting Assistant",
 )
 
-interface.launch(server_port=5000)
+interface.launch(server_port=8000)
 
